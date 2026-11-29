@@ -41,14 +41,23 @@
       a11y_m4: "Alternative text for informative images; decorative images marked appropriately",
       a11y_m5: "Form labels, status messages, and clear contact alternatives by phone and email",
       a11y_m6: "Color contrast aimed at WCAG AA for body text and controls",
+      a11y_physical_h: "Physical accessibility",
+      a11y_physical_p:
+        "The spa has a step-free entrance (no stairs). If you need help planning your visit, please call or email us in advance.",
       a11y_limits_h: "Known limitations",
       a11y_limits_p:
-        "Embedded third-party map content (Google Maps) may not fully meet accessibility standards. If the map is hard to use, please contact us and we will help with directions by phone or email.",
+        "Embedded third-party map content (Google Maps) may not fully meet accessibility standards. Use the address and the Google Maps / Waze links on this site, or contact us for directions by phone or email.",
       a11y_contact_h: "Accessibility contact",
       a11y_contact_p:
-        "If you encounter an accessibility barrier on this site, please contact us. We will do our best to respond and assist promptly.",
+        "If you encounter an accessibility barrier on this site or at the premises, please contact us. We will do our best to respond and assist promptly.",
       a11y_coord_name: "Accessibility contact: Ann Jamnong",
       a11y_back: "Back to home",
+      price_caption: "Massage prices by treatment and duration (NIS)",
+      price_na: "Not offered",
+      visit_access: "Step-free entrance — no stairs.",
+      map_alt_label: "Directions without the embedded map",
+      map_open_gmaps: "Open in Google Maps (opens in a new tab)",
+      map_open_waze: "Open in Waze (opens in a new tab)",
       hero_eyebrow: "Jerusalem · Ben Sira 3 · Thai massage only",
       hero_title_1: "Stillness,",
       hero_title_em: "made tangible.",
@@ -97,7 +106,6 @@
       price_col_60: "60 min",
       price_col_90: "90 min",
       price_col_120: "120 min",
-      price_na: "—",
       price_row_body_h: "Body massage · Traditional Thai / with oils",
       price_body_30: "—",
       price_body_50: "₪260",
@@ -252,14 +260,23 @@
       a11y_m4: "טקסט חלופי לתמונות משמעותיות; סימון תמונות דקורטיביות",
       a11y_m5: "תוויות לטופס, הודעות סטטוס וחלופות ברורות בטלפון ובמייל",
       a11y_m6: "ניגודיות צבעים בהתאם לדרישות AA לטקסט ולפקדים",
+      a11y_physical_h: "נגישות פיזית",
+      a11y_physical_p:
+        "בספא יש כניסה ללא מדרגות. אם נדרשת עזרה בתכנון הביקור, נשמח שתתקשרו או תכתבו מראש.",
       a11y_limits_h: "מגבלות ידועות",
       a11y_limits_p:
-        "תוכן מפה מוטמע מצד שלישי (Google Maps) עשוי שלא לעמוד במלואו בדרישות הנגישות. אם השימוש במפה קשה, פנו אלינו ונסייע בהכוונה בטלפון או במייל.",
+        "תוכן מפה מוטמע מצד שלישי (Google Maps) עשוי שלא לעמוד במלואו בדרישות הנגישות. אפשר להשתמש בכתובת ובקישורי Google Maps / Waze באתר, או לפנות אלינו להכוונה בטלפון או במייל.",
       a11y_contact_h: "יצירת קשר בנושא נגישות",
       a11y_contact_p:
-        "אם נתקלתם בחסם נגישות באתר, אנא פנו אלינו. נשתדל להגיב ולסייע בהקדם.",
+        "אם נתקלתם בחסם נגישות באתר או במקום עצמו, אנא פנו אלינו. נשתדל להגיב ולסייע בהקדם.",
       a11y_coord_name: "רכזת נגישות: אן ג'מננג",
       a11y_back: "חזרה לדף הבית",
+      price_caption: "מחירי עיסוי לפי טיפול ומשך (בש״ח)",
+      price_na: "לא מוצע",
+      visit_access: "כניסה ללא מדרגות.",
+      map_alt_label: "ניווט בלי המפה המוטמעת",
+      map_open_gmaps: "פתיחה ב־Google Maps (נפתח בלשונית חדשה)",
+      map_open_waze: "פתיחה ב־Waze (נפתח בלשונית חדשה)",
       hero_eyebrow: "ירושלים · בן סירא 3 · עיסוי תאילנדי",
       hero_title_1: "שקט",
       hero_title_em: "שנוגע בגוף.",
@@ -308,7 +325,6 @@
       price_col_60: "60 דק׳",
       price_col_90: "90 דק׳",
       price_col_120: "120 דק׳",
-      price_na: "—",
       price_row_body_h: "עיסויי גוף · תאילנדי מסורתי / בשילוב שמנים",
       price_body_30: "—",
       price_body_50: "₪260",
@@ -464,14 +480,23 @@
       a11y_m4: "ข้อความแทนสำหรับรูปภาพที่มีความหมาย และทำเครื่องหมายรูปตกแต่งอย่างเหมาะสม",
       a11y_m5: "ป้ายกำกับฟอร์ม ข้อความสถานะ และช่องทางติดต่อทางโทรศัพท์/อีเมล",
       a11y_m6: "ความคมชัดของสีตามเกณฑ์ AA สำหรับข้อความและปุ่ม",
+      a11y_physical_h: "การเข้าถึงสถานที่",
+      a11y_physical_p:
+        "สปามีทางเข้าแบบไร้ขั้นบันได หากต้องการความช่วยเหลือในการวางแผนการมา กรุณาโทรหรืออีเมลล่วงหน้า",
       a11y_limits_h: "ข้อจำกัดที่ทราบ",
       a11y_limits_p:
-        "แผนที่จากบุคคลที่สาม (Google Maps) อาจไม่เป็นไปตามมาตรฐานการเข้าถึงทั้งหมด หากใช้แผนที่ยาก กรุณาติดต่อเรา เราจะช่วยแนะนำทางทางโทรศัพท์หรืออีเมล",
+        "แผนที่จากบุคคลที่สาม (Google Maps) อาจไม่เป็นไปตามมาตรฐานการเข้าถึงทั้งหมด ใช้ที่อยู่และลิงก์ Google Maps / Waze ในเว็บ หรือติดต่อเราเพื่อขอเส้นทางทางโทรศัพท์หรืออีเมล",
       a11y_contact_h: "ติดต่อเรื่องการเข้าถึง",
       a11y_contact_p:
-        "หากพบอุปสรรคในการเข้าถึงเว็บไซต์ กรุณาติดต่อเรา เราจะพยายามตอบกลับและช่วยเหลือโดยเร็ว",
+        "หากพบอุปสรรคในการเข้าถึงเว็บไซต์หรือสถานที่ กรุณาติดต่อเรา เราจะพยายามตอบกลับและช่วยเหลือโดยเร็ว",
       a11y_coord_name: "ผู้ประสานงานการเข้าถึง: Ann Jamnong",
       a11y_back: "กลับหน้าแรก",
+      price_caption: "ราคาทรีตเมนต์ตามประเภทและระยะเวลา (ชีเกล)",
+      price_na: "ไม่มีบริการ",
+      visit_access: "ทางเข้าไร้ขั้นบันได",
+      map_alt_label: "เส้นทางโดยไม่ใช้แผนที่ฝัง",
+      map_open_gmaps: "เปิดใน Google Maps (แท็บใหม่)",
+      map_open_waze: "เปิดใน Waze (แท็บใหม่)",
       hero_eyebrow: "เยรูซาเล็ม · Ben Sira 3 · เฉพาะนวดไทย",
       hero_title_1: "ความนิ่ง",
       hero_title_em: "ที่สัมผัสได้จริง",
@@ -520,7 +545,6 @@
       price_col_60: "60 นาที",
       price_col_90: "90 นาที",
       price_col_120: "120 นาที",
-      price_na: "—",
       price_row_body_h: "นวดตัว · ไทยแผนโบราณ / ผสมน้ำมัน",
       price_body_30: "—",
       price_body_50: "₪260",
@@ -771,6 +795,8 @@
       var btnLang = btn.getAttribute("data-lang");
       var is = btnLang === code;
       btn.setAttribute("aria-pressed", is ? "true" : "false");
+      if (is) btn.setAttribute("aria-current", "true");
+      else btn.removeAttribute("aria-current");
       var labelKey = btnLang === "he" ? "lang_he" : btnLang === "th" ? "lang_th" : "lang_en";
       if (dict[labelKey]) btn.setAttribute("aria-label", dict[labelKey]);
     });

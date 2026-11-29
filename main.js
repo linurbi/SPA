@@ -34,17 +34,33 @@
     if (!nav.classList.contains("is-open")) return;
     nav.classList.remove("is-open");
     toggle.setAttribute("aria-expanded", "false");
+    document.body.classList.remove("nav-open");
     syncToggleAria();
+  }
+
+  function openNav() {
+    if (!toggle || !nav) return;
+    nav.classList.add("is-open");
+    toggle.setAttribute("aria-expanded", "true");
+    document.body.classList.add("nav-open");
+    syncToggleAria();
+  }
+
+  function navFocusables() {
+    if (!nav || !toggle) return [];
+    var links = Array.prototype.slice.call(nav.querySelectorAll("a[href]"));
+    return [toggle].concat(links);
   }
 
   if (toggle && nav) {
     toggle.addEventListener("click", function () {
-      var open = nav.classList.toggle("is-open");
-      toggle.setAttribute("aria-expanded", open ? "true" : "false");
-      syncToggleAria();
+      var open = !nav.classList.contains("is-open");
       if (open) {
+        openNav();
         var first = nav.querySelector("a");
         if (first) first.focus();
+      } else {
+        closeNav();
       }
     });
 
@@ -55,10 +71,37 @@
     });
 
     document.addEventListener("keydown", function (e) {
+      if (!nav.classList.contains("is-open")) return;
+      var mobileMenu = window.getComputedStyle(toggle).display !== "none";
+      if (!mobileMenu) return;
+
       if (e.key === "Escape") {
-        var wasOpen = nav.classList.contains("is-open");
+        e.preventDefault();
         closeNav();
-        if (wasOpen) toggle.focus();
+        toggle.focus();
+        return;
+      }
+
+      if (e.key !== "Tab") return;
+      var items = navFocusables();
+      if (!items.length) return;
+      var first = items[0];
+      var last = items[items.length - 1];
+      var active = document.activeElement;
+      var idx = items.indexOf(active);
+
+      if (idx === -1) {
+        e.preventDefault();
+        (e.shiftKey ? last : first).focus();
+        return;
+      }
+
+      if (e.shiftKey && idx === 0) {
+        e.preventDefault();
+        last.focus();
+      } else if (!e.shiftKey && idx === items.length - 1) {
+        e.preventDefault();
+        first.focus();
       }
     });
   }

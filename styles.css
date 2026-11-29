@@ -80,6 +80,19 @@ html {
   outline-offset: 2px;
 }
 
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -875,6 +888,15 @@ html[dir="rtl"] .hero-line {
   overflow: hidden;
 }
 
+.price-caption {
+  caption-side: top;
+  text-align: start;
+  padding: 0.85rem 1rem 0.35rem;
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--ink-muted);
+}
+
 .price-table th,
 .price-table td {
   padding: 0.9rem 1rem;
@@ -1240,7 +1262,45 @@ html[dir="rtl"] .hero-line {
   font-style: normal;
   font-size: 1.1rem;
   line-height: 1.65;
-  margin: var(--space-md) 0;
+  margin: var(--space-md) 0 var(--space-xs);
+}
+
+.visit-access {
+  margin: 0 0 var(--space-md);
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: color-mix(in srgb, var(--bg) 92%, transparent);
+}
+
+.map-alt {
+  margin: var(--space-md) 0 0;
+}
+
+.map-alt-label {
+  margin: 0 0 0.35rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--orb-a);
+}
+
+.map-alt-links {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+}
+
+.map-alt-links a {
+  font-weight: 600;
+  color: var(--bg);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.map-alt-links a:hover {
+  color: var(--orb-a);
 }
 
 .visit-card .visit-note {
@@ -1412,4 +1472,31 @@ html[dir="rtl"] .hero-line {
 
 .a11y-actions {
   margin-top: var(--space-md);
+}
+
+@media (forced-colors: active) {
+  :focus-visible {
+    outline: 3px solid CanvasText;
+    outline-offset: 3px;
+  }
+
+  .btn,
+  .nav-cta,
+  .lang-btn[aria-pressed="true"],
+  .skip-link,
+  .visit-card,
+  .contact-dl,
+  .price-table {
+    border: 1px solid CanvasText;
+  }
+
+  .logo-img {
+    mix-blend-mode: normal;
+  }
+
+  .noise,
+  .orb,
+  .hero-line {
+    display: none;
+  }
 }
