@@ -29,19 +29,37 @@
     year.textContent = String(new Date().getFullYear());
   }
 
+  function closeNav() {
+    if (!toggle || !nav) return;
+    if (!nav.classList.contains("is-open")) return;
+    nav.classList.remove("is-open");
+    toggle.setAttribute("aria-expanded", "false");
+    syncToggleAria();
+  }
+
   if (toggle && nav) {
     toggle.addEventListener("click", function () {
       var open = nav.classList.toggle("is-open");
       toggle.setAttribute("aria-expanded", open ? "true" : "false");
       syncToggleAria();
+      if (open) {
+        var first = nav.querySelector("a");
+        if (first) first.focus();
+      }
     });
 
     nav.querySelectorAll("a").forEach(function (link) {
       link.addEventListener("click", function () {
-        nav.classList.remove("is-open");
-        toggle.setAttribute("aria-expanded", "false");
-        syncToggleAria();
+        closeNav();
       });
+    });
+
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") {
+        var wasOpen = nav.classList.contains("is-open");
+        closeNav();
+        if (wasOpen) toggle.focus();
+      }
     });
   }
 

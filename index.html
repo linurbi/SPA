@@ -147,6 +147,7 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+    <a class="skip-link" href="#main-content" data-i18n="skip_to_content">Skip to main content</a>
     <div class="noise" aria-hidden="true"></div>
 
     <header class="site-header">
@@ -169,7 +170,7 @@
       </div>
       <div class="header-bar">
         <span class="header-spacer" aria-hidden="true"></span>
-        <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <nav id="site-nav" class="site-nav" data-i18n-aria="nav_primary" aria-label="Primary">
           <a href="#about" data-i18n="nav_about">About</a>
           <a href="#treatments" data-i18n="nav_treatments">Treatments</a>
           <a href="#prices" data-i18n="nav_prices">Prices</a>
@@ -179,9 +180,9 @@
         </nav>
         <div class="header-tools">
           <div class="lang-switch" role="group" data-i18n-aria="lang_label">
-            <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
-            <button type="button" class="lang-btn" data-lang="he" aria-pressed="false">עב</button>
-            <button type="button" class="lang-btn" data-lang="th" aria-pressed="false">ไทย</button>
+            <button type="button" class="lang-btn" data-lang="en" aria-pressed="true" aria-label="English">EN</button>
+            <button type="button" class="lang-btn" data-lang="he" aria-pressed="false" aria-label="Hebrew">עב</button>
+            <button type="button" class="lang-btn" data-lang="th" aria-pressed="false" aria-label="Thai">ไทย</button>
           </div>
           <button
             class="nav-toggle"
@@ -196,7 +197,7 @@
       </div>
     </header>
 
-    <main>
+    <main id="main-content" tabindex="-1">
       <section class="hero">
         <div class="hero-inner">
           <p class="eyebrow" data-i18n="hero_eyebrow">Jerusalem · Ben Sira 3 · Thai massage only</p>
@@ -619,9 +620,10 @@
               <label class="form-hp" aria-hidden="true">
                 <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" value="" />
               </label>
-              <label>
+              <label for="contact-name">
                 <span data-i18n="form_name">Name</span>
                 <input
+                  id="contact-name"
                   type="text"
                   name="name"
                   required
@@ -630,9 +632,10 @@
                   placeholder="Your name"
                 />
               </label>
-              <label>
+              <label for="contact-email">
                 <span data-i18n="form_email">Email</span>
                 <input
+                  id="contact-email"
                   type="email"
                   name="email"
                   required
@@ -641,9 +644,10 @@
                   placeholder="you@email.com"
                 />
               </label>
-              <label>
+              <label for="contact-message">
                 <span data-i18n="form_message">Message</span>
                 <textarea
+                  id="contact-message"
                   name="message"
                   rows="4"
                   required
@@ -694,6 +698,7 @@
       <p class="footer-links">
         <a href="https://sabaidee.co.il/" data-site-home data-i18n="site_link">sabaidee.co.il</a>
         <a href="#contact" data-i18n="footer_contact">Contact</a>
+        <a href="accessibility.html" data-i18n="footer_a11y">Accessibility statement</a>
       </p>
     </footer>
 

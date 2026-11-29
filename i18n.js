@@ -17,7 +17,38 @@
       nav_visit: "Visit",
       nav_open: "Open menu",
       nav_close: "Close menu",
+      nav_primary: "Primary",
       lang_label: "Language",
+      lang_en: "English",
+      lang_he: "Hebrew",
+      lang_th: "Thai",
+      skip_to_content: "Skip to main content",
+      footer_a11y: "Accessibility statement",
+      a11y_meta_title: "Accessibility statement — Sabai Dee Thai massage & Spa",
+      a11y_meta_desc:
+        "Accessibility statement for Sabai Dee Thai massage & Spa website (sabaidee.co.il), in line with Israeli Standard 5568 / WCAG 2.0 AA.",
+      a11y_h1: "Accessibility statement",
+      a11y_updated: "Last updated: 29 November 2026",
+      a11y_intro:
+        "Sabai Dee Thai massage & Spa is committed to making this website accessible to people with disabilities, in accordance with Israeli Standard 5568 and WCAG 2.0 Level AA.",
+      a11y_scope_h: "Scope",
+      a11y_scope_p:
+        "This statement covers the public pages of sabaidee.co.il, including the home page, thank-you page, and this accessibility statement.",
+      a11y_measures_h: "Accessibility measures",
+      a11y_m1: "Semantic structure with headings, landmarks, and meaningful link text",
+      a11y_m2: "Keyboard navigation, visible focus, and a skip-to-content link",
+      a11y_m3: "Language and text direction support for Hebrew (RTL), English, and Thai",
+      a11y_m4: "Alternative text for informative images; decorative images marked appropriately",
+      a11y_m5: "Form labels, status messages, and clear contact alternatives by phone and email",
+      a11y_m6: "Color contrast aimed at WCAG AA for body text and controls",
+      a11y_limits_h: "Known limitations",
+      a11y_limits_p:
+        "Embedded third-party map content (Google Maps) may not fully meet accessibility standards. If the map is hard to use, please contact us and we will help with directions by phone or email.",
+      a11y_contact_h: "Accessibility contact",
+      a11y_contact_p:
+        "If you encounter an accessibility barrier on this site, please contact us. We will do our best to respond and assist promptly.",
+      a11y_coord_name: "Accessibility contact: Ann Jamnong",
+      a11y_back: "Back to home",
       hero_eyebrow: "Jerusalem · Ben Sira 3 · Thai massage only",
       hero_title_1: "Stillness,",
       hero_title_em: "made tangible.",
@@ -197,7 +228,38 @@
       nav_visit: "הגעה",
       nav_open: "פתח תפריט",
       nav_close: "סגור תפריט",
+      nav_primary: "ניווט ראשי",
       lang_label: "שפה",
+      lang_en: "אנגלית",
+      lang_he: "עברית",
+      lang_th: "תאית",
+      skip_to_content: "דילוג לתוכן הראשי",
+      footer_a11y: "הצהרת נגישות",
+      a11y_meta_title: "הצהרת נגישות — Sabai Dee Thai massage & Spa",
+      a11y_meta_desc:
+        "הצהרת נגישות לאתר Sabai Dee Thai massage & Spa (sabaidee.co.il), בהתאם לתקן ישראלי 5568 / WCAG 2.0 AA.",
+      a11y_h1: "הצהרת נגישות",
+      a11y_updated: "עודכן לאחרונה: 29 בנובמבר 2026",
+      a11y_intro:
+        "סבאי די עיסוי תאילנדי וספא מחויבים להנגשת האתר לאנשים עם מוגבלות, בהתאם לתקן ישראלי 5568 ול־WCAG 2.0 ברמת AA.",
+      a11y_scope_h: "היקף",
+      a11y_scope_p:
+        "הצהרה זו חלה על דפי האתר הציבוריים ב־sabaidee.co.il, כולל דף הבית, דף התודה והצהרת הנגישות.",
+      a11y_measures_h: "פעולות נגישות",
+      a11y_m1: "מבנה סמנטי עם כותרות, אזורי ניווט וקישורים ברורים",
+      a11y_m2: "ניווט במקלדת, סימון פוקוס ברור וקישור דילוג לתוכן",
+      a11y_m3: "תמיכה בעברית (מימין לשמאל), אנגלית ותאית",
+      a11y_m4: "טקסט חלופי לתמונות משמעותיות; סימון תמונות דקורטיביות",
+      a11y_m5: "תוויות לטופס, הודעות סטטוס וחלופות ברורות בטלפון ובמייל",
+      a11y_m6: "ניגודיות צבעים בהתאם לדרישות AA לטקסט ולפקדים",
+      a11y_limits_h: "מגבלות ידועות",
+      a11y_limits_p:
+        "תוכן מפה מוטמע מצד שלישי (Google Maps) עשוי שלא לעמוד במלואו בדרישות הנגישות. אם השימוש במפה קשה, פנו אלינו ונסייע בהכוונה בטלפון או במייל.",
+      a11y_contact_h: "יצירת קשר בנושא נגישות",
+      a11y_contact_p:
+        "אם נתקלתם בחסם נגישות באתר, אנא פנו אלינו. נשתדל להגיב ולסייע בהקדם.",
+      a11y_coord_name: "רכזת נגישות: אן ג'מננג",
+      a11y_back: "חזרה לדף הבית",
       hero_eyebrow: "ירושלים · בן סירא 3 · עיסוי תאילנדי",
       hero_title_1: "שקט",
       hero_title_em: "שנוגע בגוף.",
@@ -378,7 +440,38 @@
       nav_visit: "ที่ตั้ง",
       nav_open: "เปิดเมนู",
       nav_close: "ปิดเมนู",
+      nav_primary: "เมนูหลัก",
       lang_label: "ภาษา",
+      lang_en: "อังกฤษ",
+      lang_he: "ฮีบรู",
+      lang_th: "ไทย",
+      skip_to_content: "ข้ามไปยังเนื้อหาหลัก",
+      footer_a11y: "คำชี้แจงการเข้าถึง",
+      a11y_meta_title: "คำชี้แจงการเข้าถึง — Sabai Dee Thai massage & Spa",
+      a11y_meta_desc:
+        "คำชี้แจงการเข้าถึงเว็บไซต์ Sabai Dee Thai massage & Spa (sabaidee.co.il) ตามมาตรฐานอิสราเอล 5568 / WCAG 2.0 AA",
+      a11y_h1: "คำชี้แจงการเข้าถึง",
+      a11y_updated: "อัปเดตล่าสุด: 29 พฤศจิกายน 2026",
+      a11y_intro:
+        "Sabai Dee Thai massage & Spa มุ่งมั่นให้เว็บไซต์นี้เข้าถึงได้สำหรับผู้พิการ ตามมาตรฐานอิสราเอล 5568 และ WCAG 2.0 ระดับ AA",
+      a11y_scope_h: "ขอบเขต",
+      a11y_scope_p:
+        "คำชี้แจงนี้ครอบคลุมหน้าสาธารณะของ sabaidee.co.il รวมถึงหน้าแรก หน้าขอบคุณ และหน้านี้",
+      a11y_measures_h: "มาตรการการเข้าถึง",
+      a11y_m1: "โครงสร้างเชิงความหมายด้วยหัวข้อ แลนด์มาร์ก และข้อความลิงก์ที่ชัดเจน",
+      a11y_m2: "นำทางด้วยแป้นพิมพ์ โฟกัสที่มองเห็นได้ และลิงก์ข้ามไปยังเนื้อหา",
+      a11y_m3: "รองรับภาษาฮีบรู (RTL) อังกฤษ และไทย",
+      a11y_m4: "ข้อความแทนสำหรับรูปภาพที่มีความหมาย และทำเครื่องหมายรูปตกแต่งอย่างเหมาะสม",
+      a11y_m5: "ป้ายกำกับฟอร์ม ข้อความสถานะ และช่องทางติดต่อทางโทรศัพท์/อีเมล",
+      a11y_m6: "ความคมชัดของสีตามเกณฑ์ AA สำหรับข้อความและปุ่ม",
+      a11y_limits_h: "ข้อจำกัดที่ทราบ",
+      a11y_limits_p:
+        "แผนที่จากบุคคลที่สาม (Google Maps) อาจไม่เป็นไปตามมาตรฐานการเข้าถึงทั้งหมด หากใช้แผนที่ยาก กรุณาติดต่อเรา เราจะช่วยแนะนำทางทางโทรศัพท์หรืออีเมล",
+      a11y_contact_h: "ติดต่อเรื่องการเข้าถึง",
+      a11y_contact_p:
+        "หากพบอุปสรรคในการเข้าถึงเว็บไซต์ กรุณาติดต่อเรา เราจะพยายามตอบกลับและช่วยเหลือโดยเร็ว",
+      a11y_coord_name: "ผู้ประสานงานการเข้าถึง: Ann Jamnong",
+      a11y_back: "กลับหน้าแรก",
       hero_eyebrow: "เยรูซาเล็ม · Ben Sira 3 · เฉพาะนวดไทย",
       hero_title_1: "ความนิ่ง",
       hero_title_em: "ที่สัมผัสได้จริง",
@@ -590,29 +683,38 @@
     root.setAttribute("lang", code === "he" ? "he" : code === "th" ? "th" : "en");
     root.setAttribute("dir", code === "he" ? "rtl" : "ltr");
 
+    var path = global.location.pathname || "";
+    var isThankYou = /thank-you\.html/.test(path);
+    var isA11y = /accessibility\.html/.test(path);
+    var pageDesc = isA11y && dict.a11y_meta_desc ? dict.a11y_meta_desc : dict.meta_desc;
+    var pageTitle = isA11y && dict.a11y_meta_title ? dict.a11y_meta_title : dict.meta_title;
+    var pageUrl = SITE_URL + (isA11y ? "/accessibility.html" : isThankYou ? "/thank-you.html" : "/");
+
     var meta = global.document.querySelector('meta[name="description"]');
-    if (meta) meta.setAttribute("content", dict.meta_desc);
+    if (meta) meta.setAttribute("content", pageDesc);
 
     var titleEl = global.document.querySelector("title");
     if (titleEl) {
-      if (/thank-you\.html/.test(global.location.pathname) && dict.thank_you_title) {
+      if (isThankYou && dict.thank_you_title) {
         titleEl.textContent = dict.thank_you_title + " — Sabai Dee";
+      } else if (isA11y && dict.a11y_meta_title) {
+        titleEl.textContent = dict.a11y_meta_title;
       } else {
         titleEl.textContent = dict.meta_title;
       }
     }
 
     var canonical = global.document.querySelector('link[rel="canonical"]');
-    if (canonical) canonical.setAttribute("href", SITE_URL + "/");
+    if (canonical) canonical.setAttribute("href", pageUrl);
 
     var ogUrl = global.document.querySelector('meta[property="og:url"]');
-    if (ogUrl) ogUrl.setAttribute("content", SITE_URL + "/");
+    if (ogUrl) ogUrl.setAttribute("content", pageUrl);
 
     var ogTitle = global.document.querySelector('meta[property="og:title"]');
-    if (ogTitle) ogTitle.setAttribute("content", dict.meta_title);
+    if (ogTitle) ogTitle.setAttribute("content", pageTitle);
 
     var ogDesc = global.document.querySelector('meta[property="og:description"]');
-    if (ogDesc) ogDesc.setAttribute("content", dict.meta_desc);
+    if (ogDesc) ogDesc.setAttribute("content", pageDesc);
 
     var ogLocale = global.document.querySelector('meta[property="og:locale"]');
     if (ogLocale) {
@@ -623,10 +725,10 @@
     }
 
     var twTitle = global.document.querySelector('meta[name="twitter:title"]');
-    if (twTitle) twTitle.setAttribute("content", dict.meta_title);
+    if (twTitle) twTitle.setAttribute("content", pageTitle);
 
     var twDesc = global.document.querySelector('meta[name="twitter:description"]');
-    if (twDesc) twDesc.setAttribute("content", dict.meta_desc);
+    if (twDesc) twDesc.setAttribute("content", pageDesc);
 
     global.document.querySelectorAll("[data-site-home]").forEach(function (el) {
       el.setAttribute("href", SITE_URL + "/");
@@ -666,8 +768,11 @@
     });
 
     global.document.querySelectorAll(".lang-btn").forEach(function (btn) {
-      var is = btn.getAttribute("data-lang") === code;
+      var btnLang = btn.getAttribute("data-lang");
+      var is = btnLang === code;
       btn.setAttribute("aria-pressed", is ? "true" : "false");
+      var labelKey = btnLang === "he" ? "lang_he" : btnLang === "th" ? "lang_th" : "lang_en";
+      if (dict[labelKey]) btn.setAttribute("aria-label", dict[labelKey]);
     });
 
     var toggle = global.document.querySelector(".nav-toggle");
